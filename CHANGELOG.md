@@ -8,3 +8,4 @@
 - v0.1.6: Performance and reliability refinement #6
 - v0.1.7: Performance and reliability refinement #7
 - v0.1.8: Performance and reliability refinement #8
+- v0.1.9: Performance and reliability refinement #9
