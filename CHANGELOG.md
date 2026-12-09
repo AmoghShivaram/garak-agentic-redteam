@@ -11,3 +11,4 @@
 - v0.1.9: Performance and reliability refinement #9
 - v0.1.10: Performance and reliability refinement #10
 - Amogha milestone #1: Verified test coverage & docs
+- Amogha milestone #2: Verified test coverage & docs
