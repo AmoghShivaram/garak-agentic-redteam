@@ -2,3 +2,4 @@
 
 - v0.1.1: Performance and reliability refinement #1
 - v0.1.2: Performance and reliability refinement #2
+- v0.1.3: Performance and reliability refinement #3
