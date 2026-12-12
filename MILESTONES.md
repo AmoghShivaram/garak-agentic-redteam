@@ -2,3 +2,4 @@
 - Dec 12 Sprint #2: Verified `garak-agentic-redteam` checks.
 - Dec 12 Sprint #3: Verified `garak-agentic-redteam` checks.
 - Dec 12 Sprint #4: Verified `garak-agentic-redteam` checks.
+- Dec 12 Sprint #5: Verified `garak-agentic-redteam` checks.
