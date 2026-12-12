@@ -17,3 +17,4 @@
 - Amogha milestone #5: Verified test coverage & docs
 - Dec 12 ommd3076 update #1: QA & dependency verification
 - Dec 12 ommd3076 update #2: QA & dependency verification
+- Dec 12 ommd3076 update #3: QA & dependency verification
