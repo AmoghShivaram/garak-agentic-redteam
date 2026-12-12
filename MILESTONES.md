@@ -1,0 +1,1 @@
+- Dec 12 Sprint #1: Verified `garak-agentic-redteam` checks.
